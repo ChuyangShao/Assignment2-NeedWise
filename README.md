@@ -2,7 +2,7 @@
 
 Two people can take turns doing the laundry while only one keeps track of the detergent. Who notices that the bottle is half empty, works out how many washes are left and remembers to buy more?
 
-It is easy to overlook how much work goes into a shopping list before anyone gets to the supermarket. I built [NeedWise](https://cm1207557518-droid.github.io/COMM2754-NeedWise/) to make that planning easier. I started with two questions.
+It is easy to overlook how much work goes into a shopping list before anyone gets to the supermarket. I built [NeedWise] to make that planning easier. I started with two questions.
 
 ## Do we have enough at home to last until our next shop?
 
